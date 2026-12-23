@@ -1,74 +1,63 @@
-# BECOMING — Your Life. Your Goals. Your Growth.
+<div align="center">
 
-**BECOMING** is an Android personal growth and life-management application built to help you move from intention to daily action—combining structured planning, goal & habit tracking, private journaling, and a practical AI assistant in one cohesive, offline-friendly space.
+# BECOMING
+### *Your life. Your goals. Your growth.*
 
-> **Note on this repository:** This public repository hosts the **BECOMING Android APK**, **real app screenshots**, and **product documentation** for easy sharing and testing. Application source code is kept in a private repository.
+A calm, intelligent Android personal growth and life-management app that helps you turn daily intentions into consistent action.
 
----
+[![Download APK](https://img.shields.io/badge/Download-becoming.apk%20(18.8%20MB)-6D4AFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FaithMutua-code/Becoming-app/raw/main/becoming.apk)
+[![Android](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#how-to-install-on-android)
+[![Package](https://img.shields.io/badge/Package-com.becoming.app-2D2640?style=for-the-badge)](#how-to-install-on-android)
 
-## Download & Install (Android)
-
-- **APK File:** [`becoming.apk`](./becoming.apk) (~18.8 MB)
-- **Package ID:** `com.becoming.app`
-- **Minimum Android Version:** Android 7.0 (API 24) or higher
-
-### Installation Steps
-1. Download [`becoming.apk`](./becoming.apk) onto your Android device.
-2. Open the downloaded file from your Notifications or File Manager.
-3. If prompted, allow **Install unknown apps** for your browser or file manager.
-4. Tap **Install**, then open **BECOMING** and create your account or sign in.
+</div>
 
 ---
 
-## What BECOMING Does
+## Download BECOMING (Android APK)
 
-### 1. Welcoming Onboarding & Authentication
-- Three-step onboarding introducing BECOMING's purpose and philosophy.
-- Email/password sign-up and sign-in with **show/hide password**, **password strength meter**, **OTP-based password recovery**, and **session persistence**.
-- Google sign-in support where configured.
+> **Direct Download:** [**Click here to download `becoming.apk` (18.8 MB)**](https://github.com/FaithMutua-code/Becoming-app/raw/main/becoming.apk)  
+> *(Or view the file in this repo: [`becoming.apk`](./becoming.apk))*
 
-### 2. Home Dashboard
-- Personalized first-name greeting and daily overview.
-- Quick-glance progress across today's tasks, active goals, habits, and recent reflections.
-- Clean Light and Dark mode designs with customizable accent colors.
-
-### 3. Daily Planner
-- Organize tasks by day and time block.
-- Track completed vs. unfinished tasks and reschedule smoothly.
-- Designed to turn daily intentions into concrete, manageable steps.
-
-### 4. Growth: Goals, Milestones & Habits
-- Break long-term goals down into actionable milestones.
-- Build and track daily habits with streak visibility and non-judgmental consistency tracking.
-- Unified **Growth** hub supporting both Light and Dark themes.
-
-### 5. Private Journal
-- Record daily progress, what you accomplished, what remained unfinished, what you learned, and what you want to improve.
-- **Private by default:** Your journal entries stay private unless you explicitly choose to share context with BECOMING AI.
-
-### 6. BECOMING AI — Practical Assistant & Bible Study Support
-BECOMING AI is designed around a clear principle: **Let humans reflect. Let AI assist. Let the user decide.**
-- **Practical Planning & Improvement:** Suggests realistic schedule adjustments, study routines, and habit strategies based on what you choose to share.
-- **Voice Input:** Hands-free speech input with a custom cat-themed microphone control.
-- **Bible Study Mode:** Helps organize Bible reading plans, study schedules, historical context, and personal study notes without claiming personal spiritual revelation.
-- **User Approval Required:** AI never modifies your tasks, goals, or schedules without your confirmation.
-
-### 7. Offline-First Experience
-- View your cached tasks, goals, habits, and journal entries even without an internet connection.
-- Make updates offline—changes queue and sync automatically when your connection returns, with clear, friendly connection messages.
-
-### 8. Profile, Customization & Account Control
-- **Edit Profile:** Update your display name and personal details.
-- **Theme & Accent Colors:** Switch between **Light**, **Dark**, and **System** themes, and personalize your accent color in Settings.
-- **Account Management:** Full self-service **Change/Reset Password** and **Delete Account** support.
+### How to Install on Android
+1. **Download** [`becoming.apk`](https://github.com/FaithMutua-code/Becoming-app/raw/main/becoming.apk) on your Android phone.
+2. **Open** the downloaded file from your browser downloads or **Files** app.
+3. If Android asks for permission, tap **Settings -> Allow from this source** (*Install unknown apps*), then go back and tap **Install**.
+4. Open **BECOMING**, create your account, and start planning your day.
 
 ---
 
-## App Screenshots (Real Emulator Captures)
+## Why BECOMING?
+
+Most productivity apps either overwhelm you with clutter or try to think for you. **BECOMING** is built around one clear principle:
+
+> **Let humans reflect. Let AI assist. Let the user decide.**
+
+- **Plan with clarity:** Organize your day, track what you finished, and adjust tomorrow without guilt.
+- **Keep your privacy:** Your journal stays private by default—BECOMING AI only reads what you explicitly allow.
+- **Works offline:** View your tasks, goals, habits, and journal anywhere; offline edits sync automatically when you're back online.
+
+---
+
+## Core Features
+
+| Feature | What You Can Do |
+| :--- | :--- |
+| **Onboarding & Auth** | 3-screen welcome flow, email sign-up/sign-in, password strength meter, OTP password reset, and Google sign-in (where configured). |
+| **Home Dashboard** | Personalized first-name greeting, daily progress overview, and quick access to today's focus in Light or Dark mode. |
+| **Daily Planner** | Schedule tasks, check off completed items, and reschedule unfinished work cleanly. |
+| **Growth Hub** | Manage long-term **Goals & Milestones** alongside daily **Habits** and streaks in one place. |
+| **Private Journal** | Record daily wins, unfinished tasks, lessons learned, and what you want to improve—private unless you share it. |
+| **BECOMING AI** | Practical planning suggestions, study routines, **voice input**, and **Bible Study** support. Never changes your data without your approval. |
+| **Offline-First Sync** | Browse cached data with no Wi-Fi, make updates offline, and auto-sync when reconnected. |
+| **Personalization & Control** | Light, Dark, and System themes, custom accent colors, profile editing, password reset, and self-service account deletion. |
+
+---
+
+## App Screenshots
 
 ### Onboarding & Authentication
 
-| Screen 1 — Introducing BECOMING | Screen 2 — The BECOMING Experience | Screen 3 — Welcome |
+| Introducing BECOMING | The BECOMING Experience | Welcome |
 | :---: | :---: | :---: |
 | ![Onboarding 1](screenshots/onboarding-1.png) | ![Onboarding 2](screenshots/onboarding-2.png) | ![Onboarding 3](screenshots/onboarding-3.png) |
 
@@ -78,17 +67,17 @@ BECOMING AI is designed around a clear principle: **Let humans reflect. Let AI a
 
 ---
 
-### Home Dashboard (Light & Dark Mode)
+### Home Dashboard (Light & Dark)
 
-| Home — Light Mode | Home — Dark Mode |
+| Light Mode | Dark Mode |
 | :---: | :---: |
 | ![Home Light](screenshots/home-light.png) | ![Home Dark](screenshots/home-dark.png) |
 
 ---
 
-### Planner, Growth & Journal
+### Planner, Growth & Private Journal
 
-| Daily Planner | Growth — Light Mode | Growth — Dark Mode | Private Journal |
+| Daily Planner | Growth (Light) | Growth (Dark) | Private Journal |
 | :---: | :---: | :---: | :---: |
 | ![Planner](screenshots/planner.png) | ![Growth Light](screenshots/growth-light.png) | ![Growth Dark](screenshots/growth-dark.png) | ![Journal](screenshots/journal.png) |
 
@@ -96,18 +85,16 @@ BECOMING AI is designed around a clear principle: **Let humans reflect. Let AI a
 
 ### BECOMING AI & Settings
 
-| BECOMING AI — Start | BECOMING AI — Response | Settings — Light Mode | Settings — Dark Mode |
+| BECOMING AI — Start | BECOMING AI — Response | Settings (Light) | Settings (Dark) |
 | :---: | :---: | :---: | :---: |
 | ![AI Start](screenshots/ai-start.png) | ![AI Response](screenshots/ai-response.png) | ![Settings Light](screenshots/settings-light.png) | ![Settings Dark](screenshots/settings-dark.png) |
 
 ---
 
-## Built With
+## Tech Stack & Repository Note
 
-- **Mobile:** Kotlin & Jetpack Compose (Material 3)
+- **Android App:** Kotlin & Jetpack Compose (Material 3)
 - **Backend & Auth:** Supabase (Auth, Postgres, Edge Functions)
-- **AI Integration:** Server-side Edge Function proxy with user-controlled context permissions
+- **AI Architecture:** Server-side Edge Function proxy with user-controlled context permissions
 
----
-
-**BECOMING — Your life. Your goals. Your growth.**
+> *This public repository hosts only the installable APK, real emulator screenshots, and documentation. The application source code is maintained in a private repository.*
